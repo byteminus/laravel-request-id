@@ -4,10 +4,10 @@ Laravel Request ID is a Tower middleware for Laravel Rust that assigns a correla
 
 ## Install
 
-From your Laravel Rust application directory, add the package from the v0.1.0 tag:
+From your Laravel Rust application directory, add the package from the v1.0.0 tag:
 
 ```sh
-cargo add laravel-request-id --git https://github.com/byteminus/laravel-request-id --tag v0.1.0
+cargo add laravel-request-id --git https://github.com/byteminus/laravel-request-id --tag v1.0.0
 ```
 
 ## Register the middleware
@@ -48,3 +48,6 @@ The result includes an `X-Request-ID` header. The same header is accessible from
 Run `cargo test --all-targets` to verify request and response behavior against Axum.
 
 MIT licensed. An independent Byteminus package.
+
+
+See the package documentation for Laravel Rust integration. This release documents compatibility with the Laravel Rust 0.2 API.
