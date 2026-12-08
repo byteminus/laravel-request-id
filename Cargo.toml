@@ -1,0 +1,18 @@
+[package]
+name = "laravel-request-id"
+version = "0.1.0"
+edition = "2021"
+description = "Request correlation ID middleware for Laravel Rust and Tower"
+license = "MIT"
+repository = "https://github.com/byteminus/laravel-request-id"
+
+[dependencies]
+http = "1"
+tower-layer = "0.3"
+tower-service = "0.3"
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["macros", "rt"] }
+tower = { version = "0.5", features = ["util"] }
