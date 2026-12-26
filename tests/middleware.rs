@@ -60,7 +60,8 @@ async fn preserves_a_valid_trusted_id_at_the_length_boundary() {
     let mut req = request();
     let accepted = HeaderValue::from_str(&format!("proxy-id._{}", "x".repeat(54))).unwrap();
     assert_eq!(accepted.as_bytes().len(), 64);
-    req.headers_mut().insert(REQUEST_ID_HEADER, accepted.clone());
+    req.headers_mut()
+        .insert(REQUEST_ID_HEADER, accepted.clone());
 
     let response = router(RequestIdLayer::new().accept_incoming(true))
         .oneshot(req)
